@@ -129,8 +129,9 @@ A valid LLM.txt file should follow this structure:
 
 ## Related Projects
 
-- [Booster Engine Docs](https://github.com/booster-engine/booster-engine-docs) — AI Visibility documentation
 - [AI Readiness Scanner](https://github.com/booster-engine/ai-readiness-scanner) — Full website AI readiness check
+- [Crawl Budget Analyzer](https://github.com/booster-engine/crawl-budget-analyzer) — Analyze crawl budget efficiency
+- [Semantic Entity Checker](https://github.com/booster-engine/semantic-entity-checker) — Check JSON-LD & Open Graph
 
 ## What is AI Visibility?
 
@@ -139,6 +140,12 @@ AI Visibility is the ability of a brand to be cited, recommended, and referenced
 ## Website
 
 🌐 [booster-engine.pl](https://booster-engine.pl)
+🔍 [AI Readiness Scanner](https://booster-engine.pl/narzedzia/ai-readiness-scanner/)
+✅ [LLM.txt Validator](https://booster-engine.pl/narzedzia/llm-txt-validator/)
+📊 [Crawl Budget Analyzer](https://booster-engine.pl/narzedzia/crawl-budget-analyzer/)
+🧩 [Semantic Entity Checker](https://booster-engine.pl/narzedzia/semantic-entity-checker/)
+🚀 [AI Visibility Booster](https://booster-engine.pl/ai-visibility-booster)
+📖 [Słownik SEO](https://booster-engine.pl/slownik-seo/)
 
 ## License
 
